@@ -595,7 +595,7 @@ function collectSettingsPackageRoots(settingsFile: string, baseDir: string): str
 }
 
 function packageDiscoveryMode(): "configured" | "all" {
-	return process.env.PI_CCIOTTI_PACKAGE_DISCOVERY === "configured" ? "configured" : "all";
+	return process.env.PI_CCIOTTI_PACKAGE_DISCOVERY === "all" ? "all" : "configured";
 }
 
 function collectPackageSubagentPaths(cwd: string, options: { includeUser: boolean; includeProject: boolean } = { includeUser: true, includeProject: true }): PackageSubagentPaths {

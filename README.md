@@ -161,3 +161,5 @@ The full reference lives in `docs/`:
 ### Package discovery performance
 
 Set `PI_CCIOTTI_PACKAGE_DISCOVERY=configured` to discover package agents only from packages declared in Pi user/project settings (plus the project root). Built-in and standalone user/project agents are unaffected. The default `all` preserves discovery of installed npm packages and global npm packages. Packages that are not explicitly declared may be omitted in `configured` mode.
+
+The Outland deployment branch defaults to `configured`; set `PI_CCIOTTI_PACKAGE_DISCOVERY=all` to opt back into the original full scan. The upstream PR remains opt-in.
